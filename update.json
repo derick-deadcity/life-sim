@@ -1,7 +1,7 @@
 {
-  "version": 1,
-  "versionName": "1.0",
+  "version": 2,
+  "versionName": "1.1",
   "url": "index.html",
-  "sha256": "3f0b2386c9bb28b87c6b1b581e0b3d9d404f64428909904d942e5e57e4e341fe",
-  "notes": "Life Sim 1.0: primeira versao. Casa 3D, morador, necessidades, modo Acessivel com voz e modo Normal. Desenvolvido por Mabo Games."
+  "sha256": "d0bb78efe0ecfa7a53d60ec7e39c40d8767430cdd2f268bffeb6a99f8c7bf116",
+  "notes": "Life Sim 1.1: musiquinha de fundo, sons de passos e das acoes, jogo deitado (paisagem), modo acessivel/normal perguntado so na primeira vez e painel de necessidades com humor e avisos. Desenvolvido por Mabo Games."
 }
