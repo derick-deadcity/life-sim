@@ -1,7 +1,7 @@
 {
-  "version": 2,
-  "versionName": "1.1",
+  "version": 3,
+  "versionName": "1.2",
   "url": "index.html",
-  "sha256": "d0bb78efe0ecfa7a53d60ec7e39c40d8767430cdd2f268bffeb6a99f8c7bf116",
-  "notes": "Life Sim 1.1: musiquinha de fundo, sons de passos e das acoes, jogo deitado (paisagem), modo acessivel/normal perguntado so na primeira vez e painel de necessidades com humor e avisos. Desenvolvido por Mabo Games."
+  "sha256": "256c3372fc1b90b8c966d89a219727d804c001f61cb7c0fdbc20983e257d9582",
+  "notes": "Life Sim 1.2: tela de abertura com a logo da Mabo Games e a logo do Life Sim, igual ao Dead City. Desenvolvido por Mabo Games."
 }
